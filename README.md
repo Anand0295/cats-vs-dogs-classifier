@@ -1,12 +1,12 @@
 # cats-vs-dogs-classifier
 
-lightweight cat vs dog image classifier using pillow + numpy visual features on streamlit.
+10-feature randomforest cat vs dog image classifier using pillow + scikit-learn on streamlit.
 
 ## what it does
-upload a jpg/png/webp image and get a cat vs dog prediction, confidence score, and extracted visual metrics (edge density, warm color bias, luminance contrast).
+extracts 10 rgb, edge-density, warm-bias, and center-contrast features via pillow and classifies cat vs dog images with a scikit-learn randomforestclassifier.
 
 ## what's not working / current limits
-uses a fast pillow/numpy heuristic instead of loading a 500mb+ tensorflow cnn so it boots cleanly on free streamlit cloud.
+uses lightweight visual feature distributions instead of a heavy 500mb+ cnn weights file to stay within free cloud memory.
 
 ## live app
 [https://anand0295-cats-vs-dogs-classifier-app-coueoj.streamlit.app/](https://anand0295-cats-vs-dogs-classifier-app-coueoj.streamlit.app/)
